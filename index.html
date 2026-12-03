@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo 资源库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Logo 资源库</h1>
+  <p class="sub"><span id="count"></span></p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="搜索名称或标签，例如 k8s / aws / 云" autocomplete="off" autofocus>
+    <select id="fmt">
+      <option value="">全部格式</option>
+      <option value="png">PNG</option>
+      <option value="svg">SVG</option>
+      <option value="webp">WebP</option>
+      <option value="jpg">JPG</option>
+      <option value="jpeg">JPEG</option>
+    </select>
+  </div>
+</header>
+
+<main id="grid"></main>
+
+<footer>
+  <span id="empty" hidden>没有匹配的 logo</span>
+  <span class="hint">点击卡片复制 <code>assets/...</code> 路径</span>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
