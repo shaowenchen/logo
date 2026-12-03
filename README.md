@@ -1,10 +1,5 @@
 # logo
 
-- 站点：GitHub Pages（从 `gh-pages` 分支发布）
-- 分支：`dev`（代码与资源，工作分支）、`master`（仅此 README）、`gh-pages`（构建产物）
-- 资源：`assets/`（png / svg / webp / jpg / jpeg），当前 83 个
-- 清单：`logos.json`（构建时由 `scripts/build.py` 生成：名称、路径、格式、大小、标签）
-
 ## 本地预览
 
 ```bash
