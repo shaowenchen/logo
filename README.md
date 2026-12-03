@@ -1,7 +1,5 @@
 # logo
 
-个人 logo 资源库：收集技术/产品标识，静态页面展示 + 搜索，点击复制路径。
-
 - 站点：GitHub Pages（从 `gh-pages` 分支发布）
 - 分支：`dev`（代码与资源，工作分支）、`master`（仅此 README）、`gh-pages`（构建产物）
 - 资源：`assets/`（png / svg / webp / jpg / jpeg），当前 83 个
